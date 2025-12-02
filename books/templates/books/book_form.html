@@ -1,0 +1,9 @@
+<h1>{{ view.object.pk|yesno:"Edytuj książki,Dodaj książki" }}</h1>
+
+<form method="post">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <button type="submit">Zapisz</button>
+</form>
+
+<a href="{% url 'book_list' %}">Powrót</a>

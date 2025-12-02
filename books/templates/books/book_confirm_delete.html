@@ -1,0 +1,8 @@
+<h1>Czy na pewno chcesz usunąć "{{ object.title }}"?</h1>
+
+<form method="post">
+    {% csrf_token %}
+    <button type="submit">Usun</button>
+</form>
+
+<a href="{% url 'book_list' %}">Anuluj</a>
